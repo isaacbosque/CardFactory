@@ -1,0 +1,12 @@
+{
+  "name": "forja-de-cartas",
+  "version": "2.0.0",
+  "description": "Compositor modular de cartas para cardgame com estrutura de pastas input/output, lote JSON, Normal/Full Art, fontes TTF e presets.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

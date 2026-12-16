@@ -1,0 +1,73 @@
+{
+  "resumo_lote": {
+    "etapa_atual": "exemplo",
+    "total_cartas": 4,
+    "distribuicao_faccao": {
+      "Círculo de Verdelume": 2,
+      "Conclave Ferrúneo": 1,
+      "Neutra": 1
+    }
+  },
+  "cartas": [
+    {
+      "id_interno": "CV-CR-001",
+      "nome": "Esporão de Seiva Viva",
+      "faccao": "Círculo de Verdelume",
+      "raridade": "Comum",
+      "tipo": "Criatura",
+      "subtipo": "Fera",
+      "custo_mana": 1,
+      "ataque": 2,
+      "vida_integridade": 1,
+      "texto_regra": "Investida. Quando esta criatura receber cura, ganha +1 de ataque permanentemente.",
+      "lore_e_relacoes": {
+        "gancho_lore": "Predador ágil das margens alagadas que se fortalece com a água mineral e a seiva que renovam o solo."
+      }
+    },
+    {
+      "id_interno": "CV-CR-006",
+      "nome": "Vaelen, Voz do Bosque Profundo",
+      "faccao": "Círculo de Verdelume",
+      "raridade": "Lendário",
+      "tipo": "Criatura",
+      "subtipo": "Guardião Ancestral",
+      "custo_mana": 5,
+      "ataque": 3,
+      "vida_integridade": 5,
+      "texto_regra": "Vínculo Vital. Quando uma criatura aliada receber cura, ela ganha +1 de vida máxima até o final do turno.",
+      "lore_e_relacoes": {
+        "gancho_lore": "Um dos mais antigos intérpretes do Círculo; vê a cura como um pacto de fôlego mútuo entre quem ampara e quem resiste."
+      }
+    },
+    {
+      "id_interno": "CF-CR-001",
+      "nome": "Autômato de Forja Leve",
+      "faccao": "Conclave Ferrúneo",
+      "raridade": "Comum",
+      "tipo": "Criatura",
+      "subtipo": "Autômato",
+      "custo_mana": 1,
+      "ataque": 1,
+      "vida_integridade": 2,
+      "texto_regra": "Cargas 2. Gaste 1 carga: esta criatura ganha +1 de ataque neste turno.",
+      "lore_e_relacoes": {
+        "gancho_lore": "Unidade operacional das fundições de Dargan Voss, projetada para tarefas rápidas e precisas em linha de montagem."
+      }
+    },
+    {
+      "id_interno": "NT-ES-001",
+      "nome": "Posto de Vigia da Encruzilhada",
+      "faccao": "Neutra",
+      "raridade": "Comum",
+      "tipo": "Estrutura",
+      "subtipo": "Fortificação",
+      "custo_mana": 2,
+      "ataque": null,
+      "vida_integridade": 4,
+      "texto_regra": "No início do seu turno, se você controlar menos criaturas que o oponente, compra 1 carta e esta Estrutura perde 2 de integridade.",
+      "lore_e_relacoes": {
+        "gancho_lore": "Torre neutra que alerta viajantes quando uma força maior se aproxima."
+      }
+    }
+  ]
+}
